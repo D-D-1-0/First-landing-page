@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pally - Your Friendly Reminder!</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+        <h1>Pally</h1>
+        <p>Your Friendly Reminder</p>
+    </header>
+
+    <main>
+        <h2>Your home</h2>
+        <button type="button" id="add-space">Add space</button>
+        <button type="button" id="free-draw">Free draw</button>
+        <button type="button" id="clear-drawing">Clear drawing</button>
+
+        <p id="status">Select “Add space” to begin.</p>
+        <button type="button" id="finish-space" disabled>Finish space</button>
+        <div id="floor-plan" aria-label="Floor plan workspace">
+            <svg id="drawing-layer" viewBox="0 0 100 100" preserveAspectRatio="none"></svg>
+        </div>
+
+
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>
