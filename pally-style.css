@@ -22,7 +22,9 @@ header {
   linear-gradient(#e9e7e2 1px, transparent 1px),
   linear-gradient(90deg, #e9e7e2 1px, transparent 1px);
   background-size: 24px 24px;
-
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
 }
 
 #add-space, #free-draw, #clear-drawing {
