@@ -70,7 +70,12 @@ floorPlan.addEventListener("pointermove", (event) => {
   const lastPoint = points[points.length - 1];
 
   // Ignore very tiny movements so we don't store too many points.
-  if (Math.hypot(x - lastPoint.x, y - lastPoint.y) > 0.8) {
+  const distanceInPixels = Math.hypot(
+  ((x - lastPoint.x) * bounds.width) / 100,
+  ((y - lastPoint.y) * bounds.height) / 100
+  );
+
+if (distanceInPixels > 8) {
     points.push({ x, y });
     showPreview();
   }
