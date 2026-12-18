@@ -16,9 +16,8 @@ header {
   border: 2px solid #b8b5ae;
   border-radius: 12px;
   margin-top: 12px;
-
+  touch-action: none;
   background: white;
-
   background-image:
   linear-gradient(#e9e7e2 1px, transparent 1px),
   linear-gradient(90deg, #e9e7e2 1px, transparent 1px);
