@@ -55,6 +55,7 @@ floorPlan.addEventListener("click", (event) => {
 floorPlan.addEventListener("pointerdown", (event) => {
   if (drawingMode !== "free") return;
 
+  event.preventDefault();
   isPointerDown = true;
   floorPlan.setPointerCapture(event.pointerId);
   addPoint(event);
